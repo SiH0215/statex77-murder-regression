@@ -1,0 +1,15 @@
+Training fit only; these are not held-out prediction metrics.
+RMSE: 2.19813 
+MAE: 1.857048 
+Residual standard error: 2.244411 
+
+	Shapiro-Wilk normality test
+
+data:  residuals(final_model)
+W = 0.97565, p-value = 0.3994
+
+Durbin-Watson statistic (alphabetical state order): 2.152136 
+State order is not temporal; this does not establish spatial independence.
+Variance score test: Chi-square = 0.01083335 , df = 1, p = 0.9171032 
+Optional non-constant variance test not run: install car and rerun.
+Optional Durbin-Watson p-value not run: install lmtest and rerun.

@@ -1,0 +1,208 @@
+Original call labelled forward actually uses default direction=both:
+
+Call:
+lm(formula = Murder ~ Population + Illiteracy + `Life Exp` + 
+    `HS Grad` + Area - 1, data = analysis_data)
+
+Coefficients:
+Population  Illiteracy  `Life Exp`   `HS Grad`        Area  
+ 2.474e-04   3.641e+00   8.476e-02  -9.077e-02   9.811e-06  
+
+
+Corrected comparisons below: no intercept in every candidate.
+
+Direction: forward 
+Start:  AIC=205.64
+Murder ~ 0
+
+             Df Sum of Sq    RSS     AIC
++ Illiteracy  1    2932.7  324.6  94.646
++ `Life Exp`  1    2568.7  688.6 131.496
++ Income      1    2467.1  790.1 138.240
++ `HS Grad`   1    2348.1  909.2 145.116
++ Population  1    1797.4 1459.8 168.318
++ Frost       1    1525.1 1732.2 176.700
++ Area        1    1351.7 1905.6 181.375
+<none>                    3257.2 205.644
+
+Step:  AIC=94.65
+Murder ~ Illiteracy - 1
+
+             Df Sum of Sq    RSS    AIC
++ Population  1    87.828 236.76 81.185
++ Income      1    39.800 284.79 90.236
++ `Life Exp`  1    34.099 290.49 91.207
++ `HS Grad`   1    31.365 293.22 91.666
++ Area        1    30.558 294.03 91.801
++ Frost       1    15.228 309.36 94.291
+<none>                    324.59 94.646
+
+Step:  AIC=81.19
+Murder ~ Illiteracy + Population - 1
+
+             Df Sum of Sq    RSS    AIC
++ Area        1   19.9377 216.82 78.875
+<none>                    236.76 81.185
++ `Life Exp`  1    7.9976 228.76 81.502
++ Income      1    7.8847 228.87 81.526
++ `HS Grad`   1    7.0991 229.66 81.694
++ Frost       1    5.8305 230.93 81.964
+
+Step:  AIC=78.87
+Murder ~ Illiteracy + Population + Area - 1
+
+             Df Sum of Sq    RSS    AIC
+<none>                    216.82 78.875
++ `Life Exp`  1    3.0117 213.81 80.190
++ Income      1    1.6563 215.16 80.499
++ `HS Grad`   1    1.2787 215.54 80.585
++ Frost       1    1.2781 215.54 80.585
+
+Call:
+lm(formula = Murder ~ Illiteracy + Population + Area - 1, data = analysis_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.9012 -1.6548  0.0973  1.8461  4.0514 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+Illiteracy 4.648e+00  3.431e-01  13.547  < 2e-16 ***
+Population 2.691e-04  6.650e-05   4.047 0.000196 ***
+Area       7.266e-06  3.533e-06   2.057 0.045414 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 2.171 on 46 degrees of freedom
+Multiple R-squared:  0.9334,	Adjusted R-squared:  0.9291 
+F-statistic:   215 on 3 and 46 DF,  p-value: < 2.2e-16
+
+
+Direction: backward 
+Start:  AIC=82.85
+Murder ~ 0 + (Population + Income + Illiteracy + `Life Exp` + 
+    `HS Grad` + Frost + Area)
+
+             Df Sum of Sq    RSS    AIC
+- Income      1     0.619 200.35 81.005
+- Frost       1     4.054 203.79 81.838
+<none>                    199.74 82.853
+- `HS Grad`   1     9.865 209.60 83.216
+- `Life Exp`  1    15.194 214.93 84.446
+- Area        1    28.226 227.96 87.330
+- Population  1    39.155 238.89 89.625
+- Illiteracy  1    46.369 246.10 91.083
+
+Step:  AIC=81.01
+Murder ~ Population + Illiteracy + `Life Exp` + `HS Grad` + Frost + 
+    Area - 1
+
+             Df Sum of Sq    RSS    AIC
+- Frost       1     4.100 204.45 79.998
+<none>                    200.35 81.005
+- `HS Grad`   1    12.550 212.90 81.982
+- `Life Exp`  1    15.085 215.44 82.562
+- Area        1    27.994 228.35 85.413
+- Population  1    40.619 240.97 88.050
+- Illiteracy  1    48.245 248.60 89.577
+
+Step:  AIC=80
+Murder ~ Population + Illiteracy + `Life Exp` + `HS Grad` + Area - 
+    1
+
+             Df Sum of Sq    RSS     AIC
+<none>                    204.45  79.998
+- `HS Grad`   1     9.354 213.81  80.190
+- `Life Exp`  1    11.087 215.54  80.585
+- Area        1    24.065 228.52  83.450
+- Population  1    58.391 262.84  90.307
+- Illiteracy  1   122.240 326.69 100.963
+
+Call:
+lm(formula = Murder ~ Population + Illiteracy + `Life Exp` + 
+    `HS Grad` + Area - 1, data = analysis_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.4565 -1.4153 -0.0963  1.4118  3.9585 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+Population  2.474e-04  6.978e-05   3.545 0.000945 ***
+Illiteracy  3.641e+00  7.098e-01   5.129 6.29e-06 ***
+`Life Exp`  8.476e-02  5.488e-02   1.545 0.129594    
+`HS Grad`  -9.077e-02  6.397e-02  -1.419 0.163004    
+Area        9.811e-06  4.311e-06   2.276 0.027784 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 2.156 on 44 degrees of freedom
+Multiple R-squared:  0.9372,	Adjusted R-squared:  0.9301 
+F-statistic: 131.4 on 5 and 44 DF,  p-value: < 2.2e-16
+
+
+Direction: both 
+Start:  AIC=82.85
+Murder ~ 0 + (Population + Income + Illiteracy + `Life Exp` + 
+    `HS Grad` + Frost + Area)
+
+             Df Sum of Sq    RSS    AIC
+- Income      1     0.619 200.35 81.005
+- Frost       1     4.054 203.79 81.838
+<none>                    199.74 82.853
+- `HS Grad`   1     9.865 209.60 83.216
+- `Life Exp`  1    15.194 214.93 84.446
+- Area        1    28.226 227.96 87.330
+- Population  1    39.155 238.89 89.625
+- Illiteracy  1    46.369 246.10 91.083
+
+Step:  AIC=81.01
+Murder ~ Population + Illiteracy + `Life Exp` + `HS Grad` + Frost + 
+    Area - 1
+
+             Df Sum of Sq    RSS    AIC
+- Frost       1     4.100 204.45 79.998
+<none>                    200.35 81.005
+- `HS Grad`   1    12.550 212.90 81.982
+- `Life Exp`  1    15.085 215.44 82.562
++ Income      1     0.619 199.74 82.853
+- Area        1    27.994 228.35 85.413
+- Population  1    40.619 240.97 88.050
+- Illiteracy  1    48.245 248.60 89.577
+
+Step:  AIC=80
+Murder ~ Population + Illiteracy + `Life Exp` + `HS Grad` + Area - 
+    1
+
+             Df Sum of Sq    RSS     AIC
+<none>                    204.45  79.998
+- `HS Grad`   1     9.354 213.81  80.190
+- `Life Exp`  1    11.087 215.54  80.585
++ Frost       1     4.100 200.35  81.005
++ Income      1     0.665 203.79  81.838
+- Area        1    24.065 228.52  83.450
+- Population  1    58.391 262.84  90.307
+- Illiteracy  1   122.240 326.69 100.963
+
+Call:
+lm(formula = Murder ~ Population + Illiteracy + `Life Exp` + 
+    `HS Grad` + Area - 1, data = analysis_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.4565 -1.4153 -0.0963  1.4118  3.9585 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+Population  2.474e-04  6.978e-05   3.545 0.000945 ***
+Illiteracy  3.641e+00  7.098e-01   5.129 6.29e-06 ***
+`Life Exp`  8.476e-02  5.488e-02   1.545 0.129594    
+`HS Grad`  -9.077e-02  6.397e-02  -1.419 0.163004    
+Area        9.811e-06  4.311e-06   2.276 0.027784 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 2.156 on 44 degrees of freedom
+Multiple R-squared:  0.9372,	Adjusted R-squared:  0.9301 
+F-statistic: 131.4 on 5 and 44 DF,  p-value: < 2.2e-16
+

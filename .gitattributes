@@ -1,0 +1,9 @@
+* text=auto
+*.R text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.pptx binary
+*.png binary
+archive/*.R -text whitespace=-blank-at-eol,-blank-at-eof
+results/*.txt whitespace=-blank-at-eol,-blank-at-eof

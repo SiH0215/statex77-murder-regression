@@ -1,0 +1,37 @@
+"Model","Variable","VIF"
+"full_intercept","Population",1.34269064319066
+"full_intercept","Income",1.98939455515604
+"full_intercept","Illiteracy",4.13595565425861
+"full_intercept","`Life Exp`",1.90142986500881
+"full_intercept","`HS Grad`",3.43727636154641
+"full_intercept","Frost",2.37346329616584
+"full_intercept","Area",1.69062493653282
+"full_no_intercept","Population",2.56922895747739
+"full_no_intercept","Income",107.429489432155
+"full_no_intercept","Illiteracy",16.3390076833948
+"full_no_intercept","`Life Exp`",265.677784780949
+"full_no_intercept","`HS Grad`",148.7747882683
+"full_no_intercept","Frost",11.431426427313
+"full_no_intercept","Area",2.8312567677452
+"m1","Population",2.51839332131236
+"m1","Income",93.8206143574678
+"m1","Illiteracy",4.87590667510761
+"m1","`HS Grad`",74.7991624628413
+"m1","Frost",8.45707029980992
+"m1","Area",1.84907652728073
+"m2","Population",2.06966215700907
+"m2","Illiteracy",4.10487706463419
+"m2","`HS Grad`",16.3953951874272
+"m2","Frost",7.80536300306196
+"m2","Area",1.84382098954703
+"m3","Population",1.78432702913773
+"m3","Illiteracy",2.50276306957323
+"m3","Frost",2.0285386582478
+"m3","Area",1.75887722309387
+"m4","Population",1.75878291754616
+"m4","Illiteracy",2.16438481327906
+"m4","Area",1.57563692496434
+"m5","Illiteracy",1.73684526925741
+"m5","Population",1.73684526925741
+"final","Illiteracy",1.73790612714973
+"final","Population",1.73790612714973
