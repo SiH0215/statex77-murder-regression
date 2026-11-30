@@ -1,6 +1,6 @@
 # 미국 50개 주 살인율 다중회귀분석
 
-2021년 10월 18일 발표. 미국 50개 주의 살인율을 종속변수로 두고, 인구·소득·문맹률·기대수명·고교 졸업률·결빙일수·면적을 설명변수 후보로 검토하였습니다. [발표자료](https://github.com/SiH0215/statex77-murder-regression/blob/main/%EB%8B%A4%EC%A4%91%ED%9A%8C%EA%B7%80%EB%B6%84%EC%84%9D_%EA%B9%80%EC%8B%9C%ED%98%84_20211016.pptx)
+미국 50개 주 살인율 예측 실습 . [발표자료](https://github.com/SiH0215/statex77-murder-regression/blob/main/%EB%8B%A4%EC%A4%91%ED%9A%8C%EA%B7%80%EB%B6%84%EC%84%9D_%EA%B9%80%EC%8B%9C%ED%98%84_20211016.pptx)
 
 ## 변수 설명
 
